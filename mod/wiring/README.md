@@ -2,7 +2,7 @@
 
 Ce câblage va avec la configuration de [`mod/firmware`](../firmware/README.md). **Il n'a pas encore été testé sur du matériel.**
 
-Pièces à prévoir : [liste des pièces](liste-des-pieces.md)
+Pièces, quantités et achats : [liste des pièces](liste-des-pieces.md)
 
 Version à imprimer : [`cablage-xiao-esp32c6.pdf`](cablage-xiao-esp32c6.pdf)
 
@@ -25,6 +25,8 @@ Version à imprimer : [`cablage-xiao-esp32c6.pdf`](cablage-xiao-esp32c6.pdf)
 
 **Attention :** le SEN66 s'alimente en 3,3 V, jamais en 5 V. Repère les fils de son câble
 par leur numéro de broche au multimètre, pas par leur couleur.
+Un câble de SEN55 a les mêmes broches 1 à 4, mais le SEN55 s'alimente en 5 V : voir
+[Câble du SEN66](liste-des-pieces.md#câble-du-sen66).
 
 La barrette Adafruit 1426 a 8 LED : le programme allume les 6 premières. Soude les fils du côté
 marqué DIN, pas DOUT. Son 5 V peut être marqué « 5VDC » ou « 4-7VDC ».
