@@ -31,6 +31,24 @@ Un câble de SEN55 a les mêmes broches 1 à 4, mais le SEN55 s'alimente en 5 V 
 La barrette Adafruit 1426 a 8 LED : le programme allume les 6 premières. Soude les fils du côté
 marqué DIN, pas DOUT. Son 5 V peut être marqué « 5VDC » ou « 4-7VDC ».
 
+## Connecteurs
+
+Quatre embases JST au pas de 2,54 mm, **toutes de taille différente** pour ne pas pouvoir les intervertir.
+La broche 1 est toujours celle du haut sur le plan, même si le connecteur porte un autre numéro.
+
+| Connecteur | Trous | 1 | 2 | 3 | 4 | 5 | 6 |
+|---|---|---|---|---|---|---|---|
+| CN1, SEN66 | A11 à A16 | VDD 3,3 V | GND | SDA | SCL | vide | vide |
+| CN2, écran | J2 à J6 | GND | VCC 3,3 V | CLK | CS | DIN | |
+| CN3, écran | A4 à A7 | DC | RST | BUSY | vide | | |
+| CN4, LED | J10 à J12 | DIN | GND | 5V | | | |
+
+Souder d'abord les fils isolés, car certains passent sous la XIAO, puis les résistances et la diode,
+la XIAO sur ses barrettes, les connecteurs et enfin les condensateurs. La place est comptée : présenter
+les embases et la XIAO à blanc avant de souder. Sans connecteur, les fils peuvent aller dans les mêmes trous.
+
+Avant de brancher un module, contrôler son câble broche par broche au multimètre.
+
 ## Schéma
 
 ![Schéma de câblage](cablage-schema.png)

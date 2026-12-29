@@ -21,19 +21,19 @@ Pièces de la variante XIAO ESP32C6. Les emplacements renvoient au
 
 | Pièce | Besoin | Acheté | Prix unitaire | Emplacement | Rôle |
 |---|---|---|---|---|---|
-| [Résistance 10 kΩ, YAGEO MFR-25FRF52-10K](https://www.mouser.com/en/ProductDetail/YAGEO/MFR-25FRF52-10K?qs=5furm%2FeQHzSFNehIjUjbug%3D%3D) | 2 | 10 | 0,037 € HT | C1 à C9, A2 à A10 | Tirage au 3,3 V de SDA et SCL |
-| [Résistance 330 Ω, YAGEO MFR-25FRF52-330R](https://www.mouser.com/en/ProductDetail/YAGEO/MFR-25FRF52-330R?qs=oAGoVhmvjhxv5KjCXy24Qg%3D%3D) | 1 | 10 | 0,037 € HT | C14 à C17 | Protection de l'entrée des LED |
-| [Diode 1N4007, onsemi 1N4007RLG](https://www.mouser.com/ProductDetail/onsemi/1N4007RLG?qs=y2kkmE52mdNdleuoURVocQ%3D%3D) | 1 | 10 | 0,093 € HT | H12 à H16, trait côté H16 | Abaisse un peu la tension des LED, pour qu'elles lisent bien le signal 3,3 V |
-| [Condensateur 100 µF 16 V, Panasonic EEU-FC1C101](https://www.mouser.com/en/ProductDetail/Panasonic-Industry/EEU-FC1C101?qs=GthJePliqcHI6kDPx1urtQ%3D%3D) | 2 | 20 | 0,27 € HT | + en E10 et − en F10 ; + en G16 et − en G17 | Le premier absorbe les pointes de courant du SEN66, le second stabilise l'alimentation des LED |
+| [Résistance 10 kΩ, YAGEO MFR-25FRF52-10K](https://www.mouser.com/en/ProductDetail/YAGEO/MFR-25FRF52-10K?qs=5furm%2FeQHzSFNehIjUjbug%3D%3D) | 2 | 10 | 0,037 € HT | E13 à F13, E14 à F14 | Tirage au 3,3 V de SDA et SCL |
+| [Résistance 330 Ω, YAGEO MFR-25FRF52-330R](https://www.mouser.com/en/ProductDetail/YAGEO/MFR-25FRF52-330R?qs=oAGoVhmvjhxv5KjCXy24Qg%3D%3D) | 1 | 10 | 0,037 € HT | E10 à F10 | Protection de l'entrée des LED |
+| [Diode 1N4007, onsemi 1N4007RLG](https://www.mouser.com/ProductDetail/onsemi/1N4007RLG?qs=y2kkmE52mdNdleuoURVocQ%3D%3D) | 1 | 10 | 0,093 € HT | H8 à H12, trait côté H12 | Abaisse un peu la tension des LED, pour qu'elles lisent bien le signal 3,3 V |
+| [Condensateur 100 µF 16 V, Panasonic EEU-FC1C101](https://www.mouser.com/en/ProductDetail/Panasonic-Industry/EEU-FC1C101?qs=GthJePliqcHI6kDPx1urtQ%3D%3D) | 2 | 20 | 0,27 € HT | + en J14 et − en J15 ; + en G17 et − en G16 | Le premier absorbe les pointes de courant du SEN66, le second stabilise l'alimentation des LED |
 
-La bande claire du condensateur indique le −. Pour celui de E10-F10, écarter les pattes de 2,5 à 7,6 mm.
+La bande claire du condensateur indique le −.
 
 ## Montage et alimentation
 
 | Pièce | Besoin | Acheté | Prix unitaire | Détail |
 |---|---|---|---|---|
-| [Nappe 6 fils de couleur, 28 AWG, 4,5 m, SparkFun CAB-10646](https://www.mouser.com/ProductDetail/SparkFun/CAB-10646/?qs=WyAARYrbSna9JSJubALqcA%3D%3D) | environ 1 m | 2 | 4,00 € HT | Fils à séparer : 7 liaisons sur la plaque et 3 fils vers les LED |
-| Connecteurs JST mâle et femelle, 8 broches au pas de 2,54 mm | facultatif | déjà disponible | | Côté plaque du câble de l'écran, à monter au bout des fils : 8 lignes voisines ne sont pas libres sur la plaque |
+| [Nappe 6 fils de couleur, 28 AWG, 4,5 m, SparkFun CAB-10646](https://www.mouser.com/ProductDetail/SparkFun/CAB-10646/?qs=WyAARYrbSna9JSJubALqcA%3D%3D) | environ 1 m | 2 | 4,00 € HT | Fils à séparer : 12 liaisons sur la plaque, câble des LED et câble du SEN66 |
+| Connecteurs JST au pas de 2,54 mm (embase, boîtier et contacts) : 3, 4, 5 et 6 broches | 1 de chaque | déjà disponible | | Embases droites sur la plaque, voir [Connecteurs](README.md#connecteurs) |
 | Gaine thermorétractable fine | 1 | | | Isole les fils inutilisés du SEN66 et les soudures des LED |
 | Câble USB-C | 1 | | | Doit transmettre les données, pas seulement charger |
 | Chargeur USB 5 V, 1 A ou plus | 1 | | | Alimente le capteur une fois installé |
@@ -48,16 +48,16 @@ La bande claire du condensateur indique le −. Pour celui de E10-F10, écarter 
 
 ## Câble du SEN66
 
-| Broche | SEN66 | Sur la plaque |
+| Broche du SEN66 | Signal | Connecteur CN1 |
 |---|---|---|
-| 1 | VDD, **3,3 V** | E9 |
-| 2 | GND | G9 |
-| 3 | SDA | B1 |
-| 4 | SCL | B2 |
-| 5 | GND, relié à la broche 2 dans le capteur | non connecté |
-| 6 | VDD, relié à la broche 1 dans le capteur | non connecté, à isoler |
+| 1 | VDD, **3,3 V** | 1 (A11) |
+| 2 | GND | 2 (A12) |
+| 3 | SDA | 3 (A13) |
+| 4 | SCL | 4 (A14) |
+| 5 | GND, relié à la broche 2 dans le capteur | 5, laisser vide |
+| 6 | VDD, relié à la broche 1 dans le capteur | 6, laisser vide |
 
-Un câble de SEN55 a les mêmes broches 1 à 4 et le même connecteur, mais **le SEN55 s'alimente en 5 V
+Ne mettre que 4 fils, broches 1 à 4. Un câble de SEN55 a les mêmes broches 1 à 4 et le même connecteur, mais **le SEN55 s'alimente en 5 V
 et le SEN66 en 3,3 V**. Avant de réutiliser un câble de SEN55, vérifier que son fil 1 ne va plus au 5 V.
 La broche 6, inutilisée sur le SEN55, porte le 3,3 V sur le SEN66 : elle ne doit toucher ni GND ni un autre fil.
 
