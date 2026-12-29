@@ -34,6 +34,8 @@ La bande claire du condensateur indique le −.
 |---|---|---|---|---|
 | [Nappe 6 fils de couleur, 28 AWG, 4,5 m, SparkFun CAB-10646](https://www.mouser.com/ProductDetail/SparkFun/CAB-10646/?qs=WyAARYrbSna9JSJubALqcA%3D%3D) | environ 1 m | 2 | 4,00 € HT | Fils à séparer : 12 liaisons sur la plaque, câble des LED et câble du SEN66 |
 | Connecteurs JST au pas de 2,54 mm (embase, boîtier et contacts) : 3, 4, 5 et 6 broches | 1 de chaque | déjà disponible | | Embases droites sur la plaque, voir [Connecteurs](README.md#connecteurs) |
+| Barrette femelle 7 broches, pas de 2,54 mm | 2 | déjà disponible | | Sur la plaque, en D1 à D7 et H1 à H7. Rend la XIAO démontable |
+| Barrette mâle 7 broches, pas de 2,54 mm | 2 | déjà disponible | | Sous la XIAO, fournie avec la carte chez GoTronic |
 | Gaine thermorétractable fine | 1 | | | Isole les fils inutilisés du SEN66 et les soudures des LED |
 | Câble USB-C | 1 | | | Doit transmettre les données, pas seulement charger |
 | Chargeur USB 5 V, 1 A ou plus | 1 | | | Alimente le capteur une fois installé |

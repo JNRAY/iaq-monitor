@@ -44,9 +44,24 @@ sur le plan, même si le connecteur porte un autre numéro.
 | CN3, écran | A4 à A7 | DC | RST | BUSY | vide | | |
 | CN4, LED | J10 à J12 | DIN | GND | 5V | | | |
 
-Souder d'abord les fils isolés, car certains passent sous la XIAO, puis les résistances et la diode,
-la XIAO sur ses barrettes, les connecteurs et enfin les condensateurs. La place est comptée : présenter
-les embases et la XIAO à blanc avant de souder. Sans connecteur, les fils peuvent aller dans les mêmes trous.
+Sans connecteur, les fils peuvent aller dans les mêmes trous.
+
+## Montage
+
+La XIAO est démontable : elle s'enfiche dans deux barrettes femelles de 7 broches, en D1 à D7 et H1 à H7.
+
+1. Souder les 12 fils isolés, à plat.
+2. Souder les résistances et la diode.
+3. Souder les barrettes mâles sous la XIAO, puis les barrettes femelles sur la plaque. Les garder emboîtées
+   pendant la soudure pour qu'elles restent alignées.
+4. Souder les connecteurs, puis les condensateurs.
+5. Enficher la XIAO en dernier, USB en haut.
+
+**La XIAO peut entrer à l'envers dans ses barrettes, ce qui peut l'abîmer** : repérer le côté USB sur la plaque.
+Ne l'enficher et ne la retirer que hors tension.
+
+La place est comptée : environ 0,4 mm calculé entre la barrette en H et CN2. Présenter les barrettes et les
+connecteurs à blanc, prise de CN2 enfichée, avant de souder.
 
 Avant de brancher un module, contrôler son câble broche par broche au multimètre.
 
