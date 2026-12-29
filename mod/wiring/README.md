@@ -1,0 +1,34 @@
+# Câblage de la variante XIAO ESP32C6
+
+Ce câblage va avec la configuration de [`mod/firmware`](../firmware/README.md), qui donne
+aussi la liste du matériel. **Il n'a pas encore été testé sur du matériel.**
+
+Version à imprimer : [`cablage-xiao-esp32c6.pdf`](cablage-xiao-esp32c6.pdf)
+
+## Broches
+
+| XIAO | GPIO | Relié à |
+|---|---|---|
+| D0 | 0 | SEN66 broche 3 (SDA), avec 10 kΩ vers 3V3 |
+| D1 | 1 | SEN66 broche 4 (SCL), avec 10 kΩ vers 3V3 |
+| D2 | 2 | Entrée DIN des LED, à travers 330 Ω |
+| D3 | 21 | Écran DC |
+| D4 | 22 | Écran RST |
+| D5 | 23 | Écran BUSY |
+| D8 | 19 | Écran DIN |
+| D9 | 20 | Écran CS |
+| D10 | 18 | Écran CLK |
+| 3V3 | | SEN66 broche 1 (VDD) et écran VCC |
+| 5V | | LED 5 V, à travers la diode 1N4007 |
+| GND | | SEN66 broche 2, écran et LED |
+
+**Attention :** le SEN66 s'alimente en 3,3 V, jamais en 5 V. Repère les fils de son câble
+par leur numéro de broche au multimètre, pas par leur couleur.
+
+## Schéma
+
+![Schéma de câblage](cablage-schema.png)
+
+## Plan de la plaque uPesy (17 lignes)
+
+![Implantation sur la plaque](cablage-plaque.png)

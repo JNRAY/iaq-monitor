@@ -18,7 +18,6 @@ et des modules du commerce, câblés sur une petite plaque à souder uPesy de 17
 | [`aq-monitor-xiao.yaml`](aq-monitor-xiao.yaml) | Configuration ESPHome |
 | [`Inter-Bold.ttf`](Inter-Bold.ttf) | Police de l'écran, à placer à côté de la configuration |
 | [`secrets.example.yaml`](secrets.example.yaml) | Modèle pour le Wi-Fi et la clé API |
-| [`cablage-xiao-esp32c6.pdf`](cablage-xiao-esp32c6.pdf) | Schéma et implantation, à imprimer |
 
 ## Matériel
 
@@ -32,27 +31,7 @@ et des modules du commerce, câblés sur une petite plaque à souder uPesy de 17
 
 ## Câblage
 
-| XIAO | GPIO | Relié à |
-|---|---|---|
-| D0 | 0 | SEN66 broche 3 (SDA), avec 10 kΩ vers 3V3 |
-| D1 | 1 | SEN66 broche 4 (SCL), avec 10 kΩ vers 3V3 |
-| D2 | 2 | Entrée DIN des LED, à travers 330 Ω |
-| D3 | 21 | Écran DC |
-| D4 | 22 | Écran RST |
-| D5 | 23 | Écran BUSY |
-| D8 | 19 | Écran DIN |
-| D9 | 20 | Écran CS |
-| D10 | 18 | Écran CLK |
-| 3V3 | | SEN66 broche 1 (VDD) et écran VCC |
-| 5V | | LED 5 V, à travers la diode 1N4007 |
-| GND | | SEN66 broche 2, écran et LED |
-
-**Attention :** le SEN66 s'alimente en 3,3 V, jamais en 5 V. Repère les fils de son câble
-par leur numéro de broche au multimètre, pas par leur couleur.
-
-![Schéma de câblage](cablage-schema.png)
-
-![Implantation sur la plaque](cablage-plaque.png)
+Le tableau des broches, le schéma et le plan de la plaque sont dans [`mod/wiring`](../wiring/README.md).
 
 ## Installation
 
