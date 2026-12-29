@@ -1,7 +1,8 @@
 # Câblage de la variante XIAO ESP32C6
 
-Ce câblage va avec la configuration de [`mod/firmware`](../firmware/README.md), qui donne
-aussi la liste du matériel. **Il n'a pas encore été testé sur du matériel.**
+Ce câblage va avec la configuration de [`mod/firmware`](../firmware/README.md). **Il n'a pas encore été testé sur du matériel.**
+
+Pièces à prévoir : [liste des pièces](liste-des-pieces.md)
 
 Version à imprimer : [`cablage-xiao-esp32c6.pdf`](cablage-xiao-esp32c6.pdf)
 

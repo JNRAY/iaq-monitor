@@ -1,0 +1,35 @@
+# Liste des pièces
+
+Pièces de la variante XIAO ESP32C6. Les emplacements renvoient au
+[plan de la plaque](README.md#plan-de-la-plaque-upesy-17-lignes).
+Prix relevés le 29 décembre 2026, hors port : ils peuvent changer.
+
+## Modules
+
+| Qté | Pièce | Détail | Prix relevé |
+|---|---|---|---|
+| 1 | [Seeed XIAO ESP32C6](https://www.gotronic.fr/art-carte-xiao-esp32c6-38917.htm) | Barrettes à souder incluses | 6,50 € |
+| 1 | [Sensirion SEN66](https://www.mouser.es/en/ProductDetail/Sensirion/SEN66-SIN-T?qs=efUn273yAhdgABVMGP9Llw%3D%3D) | Référence SEN66-SIN-T | 55,08 € (TVA à vérifier) |
+| 1 | [Écran Waveshare 3,7" e-Paper HAT](https://opencircuit.shop/product/3.7inch-e-paper-e-ink-display-hat-raspberry-pi) | 480 × 280, noir et blanc, version HAT avec son câble 8 fils. Ne pas prendre la version « (G) » en couleur ni l'écran nu sans carte | 43,75 € |
+| 6 | LED WS2812B 5 V | Un morceau de ruban de 6 LED | non relevé |
+
+## Petits composants
+
+| Qté | Pièce | Emplacement | Rôle |
+|---|---|---|---|
+| 2 | Résistance 10 kΩ | C1 à C9, A2 à A10 | Tirage au 3,3 V de SDA et SCL |
+| 1 | Résistance 330 Ω | C14 à C17 | Protection de l'entrée des LED |
+| 1 | Diode 1N4007 | H12 à H16, trait côté H16 | Abaisse un peu la tension des LED, pour qu'elles lisent bien le signal 3,3 V |
+| 1 | Condensateur 100 µF, 10 V ou plus | + en E10, − en F10 | Absorbe les pointes de courant du SEN66 |
+| 1 | Condensateur 100 µF, 10 V ou plus | + en G16, − en G17 | Stabilise l'alimentation des LED |
+
+## Montage
+
+| Qté | Pièce | Détail | Prix relevé |
+|---|---|---|---|
+| 1 | Plaque à souder uPesy, 17 lignes | Trous A-E reliés entre eux, de même F-J | non relevé |
+| 1 | [Câble JST-GH 6 broches](https://opencircuit.shop/product/jst-gh-1.25mm-pitch-6-pin-cable-100mm-long) | Pas de 1,25 mm, à couper en deux pour le SEN66 | 4,50 € |
+| 1 | Fil isolé fin | Liaisons sur la plaque et vers les LED | non relevé |
+| 1 | Câble USB-C | Doit transmettre les données, pas seulement charger | non relevé |
+
+Les pièces du boîtier seront ajoutées quand il sera adapté.

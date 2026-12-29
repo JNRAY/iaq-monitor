@@ -21,13 +21,7 @@ et des modules du commerce, câblés sur une petite plaque à souder uPesy de 17
 
 ## Matériel
 
-- Seeed XIAO ESP32C6
-- Capteur Sensirion SEN66 et câble JST-GH 6 broches au pas de 1,25 mm
-- Écran Waveshare 3,7" e-Paper HAT, noir et blanc (pas la version « (G) » en couleur)
-- 6 LED WS2812B 5 V
-- 2 résistances de 10 kΩ, 1 résistance de 330 Ω, 1 diode 1N4007
-- 2 condensateurs de 100 µF (10 V ou plus)
-- Plaque uPesy de 17 lignes et fil isolé
+Voir la [liste des pièces](../wiring/liste-des-pieces.md).
 
 ## Câblage
 
