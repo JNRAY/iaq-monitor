@@ -34,12 +34,13 @@ marqué DIN, pas DOUT. Son 5 V peut être marqué « 5VDC » ou « 4-7VDC ».
 ## Connecteurs
 
 Quatre embases JST au pas de 2,54 mm, **toutes de taille différente** pour ne pas pouvoir les intervertir.
-La broche 1 est toujours celle du haut sur le plan, même si le connecteur porte un autre numéro.
+Les encoches sont tournées vers l'extérieur de la plaque. La broche 1 est toujours celle du haut
+sur le plan, même si le connecteur porte un autre numéro.
 
 | Connecteur | Trous | 1 | 2 | 3 | 4 | 5 | 6 |
 |---|---|---|---|---|---|---|---|
-| CN1, SEN66 | A11 à A16 | VDD 3,3 V | GND | SDA | SCL | vide | vide |
-| CN2, écran | J2 à J6 | GND | VCC 3,3 V | CLK | CS | DIN | |
+| CN1, SEN66 | A11 à A15 | VDD 3,3 V | GND | SDA | SCL | vide | |
+| CN2, écran | J2 à J7 | GND | VCC 3,3 V | CLK | CS | DIN | vide |
 | CN3, écran | A4 à A7 | DC | RST | BUSY | vide | | |
 | CN4, LED | J10 à J12 | DIN | GND | 5V | | | |
 

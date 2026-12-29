@@ -55,7 +55,7 @@ La bande claire du condensateur indique le −.
 | 3 | SDA | 3 (A13) |
 | 4 | SCL | 4 (A14) |
 | 5 | GND, relié à la broche 2 dans le capteur | 5, laisser vide |
-| 6 | VDD, relié à la broche 1 dans le capteur | 6, laisser vide |
+| 6 | VDD, relié à la broche 1 dans le capteur | pas de place prévue |
 
 Ne mettre que 4 fils, broches 1 à 4. Un câble de SEN55 a les mêmes broches 1 à 4 et le même connecteur, mais **le SEN55 s'alimente en 5 V
 et le SEN66 en 3,3 V**. Avant de réutiliser un câble de SEN55, vérifier que son fil 1 ne va plus au 5 V.
