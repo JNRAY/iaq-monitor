@@ -30,6 +30,6 @@ par leur numéro de broche au multimètre, pas par leur couleur.
 
 ![Schéma de câblage](cablage-schema.png)
 
-## Plan de la plaque uPesy (17 lignes)
+## Plan de la plaque uPesy Mini (17 lignes)
 
 ![Implantation sur la plaque](cablage-plaque.png)
