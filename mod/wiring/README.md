@@ -12,7 +12,7 @@ Version à imprimer : [`cablage-xiao-esp32c6.pdf`](cablage-xiao-esp32c6.pdf)
 |---|---|---|
 | D0 | 0 | SEN66 broche 3 (SDA), avec 10 kΩ vers 3V3 |
 | D1 | 1 | SEN66 broche 4 (SCL), avec 10 kΩ vers 3V3 |
-| D2 | 2 | Entrée DIN des LED, à travers 330 Ω |
+| D2 | 2 | Barrette de LED, DIN, à travers 330 Ω |
 | D3 | 21 | Écran DC |
 | D4 | 22 | Écran RST |
 | D5 | 23 | Écran BUSY |
@@ -20,11 +20,14 @@ Version à imprimer : [`cablage-xiao-esp32c6.pdf`](cablage-xiao-esp32c6.pdf)
 | D9 | 20 | Écran CS |
 | D10 | 18 | Écran CLK |
 | 3V3 | | SEN66 broche 1 (VDD) et écran VCC |
-| 5V | | LED 5 V, à travers la diode 1N4007 |
-| GND | | SEN66 broche 2, écran et LED |
+| 5V | | Barrette de LED, 5V, à travers la diode 1N4007 |
+| GND | | SEN66 broche 2, écran et barrette de LED |
 
 **Attention :** le SEN66 s'alimente en 3,3 V, jamais en 5 V. Repère les fils de son câble
 par leur numéro de broche au multimètre, pas par leur couleur.
+
+La barrette Adafruit 1426 a 8 LED : le programme allume les 6 premières. Soude les fils du côté
+marqué DIN, pas DOUT. Son 5 V peut être marqué « 5VDC » ou « 4-7VDC ».
 
 ## Schéma
 

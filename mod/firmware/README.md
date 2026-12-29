@@ -46,6 +46,7 @@ Tant que l'écran n'est pas branché, le message `Refresh BUSY high was not obse
 
 - Carte XIAO ESP32C6 avec 4 Mo de mémoire au lieu de 8.
 - SDA et SCL sur GPIO0 et GPIO1, LED sur GPIO2. Les broches de l'écran sont inchangées.
+- 6 LED pilotées comme à l'origine, sur une barrette qui en compte 8 : les deux dernières restent éteintes.
 - Antenne interne de la XIAO sélectionnée (GPIO3 et GPIO14 à l'état bas).
 - Police Inter Bold en fichier local, sans téléchargement depuis Google Fonts.
 - Clé API lue dans `secrets.yaml`.
